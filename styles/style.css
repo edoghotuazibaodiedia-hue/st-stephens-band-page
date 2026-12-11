@@ -1,0 +1,646 @@
+.hero{
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%, rgba(0,0,0,0.5)50%), url(../images/backkground.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Poppins;
+    gap: 40px;
+}
+
+.hero h3{
+    font-size: 60px;
+    text-align: center;
+    animation: slideToDown 1s ease;
+}
+
+@keyframes slideToDown {
+    from{
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero p{
+    font-size: 25px;
+    width: 700px;
+    text-align: center;
+    animation: slideRight 1s ease;
+}
+
+@keyframes slideDown {
+    from{
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.hero .btn{
+    width: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero .btn button{
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn button:first-child{
+    background: #DCB062;
+    color: #141726;
+    font-size: 16px;
+    animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn button:last-child{
+    background-color: #DF050B;
+    color: #fff;
+    font-size: 16px;
+    animation: slideUp 1s ease;
+    animation-delay: 0.1s;
+}
+
+.who{
+    justify-self: center;
+    margin-top: 100px;
+    width: 90%;
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+.who img{
+    width: 500px;
+}
+
+.who_content{
+    width: 700px;
+}
+
+.who_content h3{
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #DCB062;
+}
+
+.who_content p{
+    font-size: 20px;
+    margin-top: 10px;
+    line-height: 30px;
+    color: #80807f;
+    color: #a7a7a7;
+}
+
+.who_content button{
+    width: 150px;
+    height: 50px;
+    font-size: 12px;
+    margin-top: 10px;
+    border: none;
+    background: #DF050B;
+    color: #fff;
+    cursor: pointer;
+}
+
+.purpose{
+    width: 90%;
+    height: 400px;
+    justify-self: center;
+}
+
+.purpose h3{
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #DCB062;
+}
+
+.purpose .container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.purpose .container .box{
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    color: #80807f;
+    border-radius: 5px;
+    box-shadow: 0 0px 2px #DCB062;
+    transition: .2s ease;
+    cursor: pointer;
+}
+
+.purpose .container .box:hover{
+    transform: scale(1.05);
+    background: #DCB062;
+    color: #141726;
+}
+
+.purpose .container .box .icon{
+    background: #141726;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.purpose .container .box h4{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.meet_team{
+    width: 90%;
+    height: 400px;
+    justify-self: center;
+}
+
+.meet_team h3{
+    font-size: 40px;
+    color: #DCB062;
+}
+
+.member_containers{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    transform: scale(0.8);
+}
+
+.member_container{
+    margin-top: 30px;
+    margin-bottom: 20px;
+    min-height: 200px;
+    width: 650px;
+    display: flex;
+}
+
+.member_box{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 250px;
+}
+
+.member_container .member_card{
+    width: 300px;
+    margin-top: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    background: #DCB062;
+    color: #141726;
+}
+
+.member_container .member_card h4{
+    margin-top: 60px;
+    font-size: 18px;
+}
+
+.member_card .image{
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+    border: 5px solid #141726;
+    background: #B8B5DB;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+}
+
+.member_card .image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+}
+
+#md_img{
+    margin-top: 40px;
+}
+
+#mercy_img{
+    margin-top: 20px;
+    margin-right: 15px;
+}
+
+#view_all{
+    color: #DCB062;
+    font-size: 18px;
+}
+
+.testimonial{
+    margin-top: 150px;
+    width: 90%;
+    justify-self: center;
+}
+
+.testimonial h3{
+    font-size: 40px;
+    color: #DCB062;
+}
+
+.testimonial #intro{
+    margin-bottom: 20px;
+}
+
+.testimonial_card{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.testimonial_card .testimonial_box{
+    width: 600px;
+    background: #DCB062;
+    padding: 10px;
+    border-radius: 5px;
+    color: #080B2A;
+}
+
+.testimonial_card .testimonial_box p{
+    margin-bottom: 10px;
+}
+
+.cta{
+    margin-top: 100px;
+    width: 90%;
+    height: 200px;
+    justify-self: center;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+}
+
+.cta h3{
+    font-size: 40px;
+    color: #DCB062;
+}
+
+.cta button{
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #DF050B;
+    color: #fff;
+    font-size: 16px;
+}
+
+footer{
+    justify-self: center;
+    width: 90%;
+    padding-bottom: 40px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.footer{
+    width: 100%;
+    justify-self: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer .logo_head h4{
+    font-size: 20px;
+    color: #DCB062;
+}
+
+.footer .logo_head p{
+    width: 300px;
+    font-size: 13px;
+    line-height: 34px;
+}
+
+.quick_links{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.quick_links h4{
+    font-size: 20px;
+    color: #DCB062;
+}
+
+.quick_links a{
+    color: #fff;
+    transition: .3s ease;
+}
+
+.quick_links a:hover{
+    color: #DCB062;
+}
+
+.connect{
+    display: flex;
+    flex-direction: column;
+    color: #DCB062;
+}
+
+.connect .icon_links a{
+    color: #fff;
+    transition: .3s ease;
+}
+
+.connect .icon_links a:hover{
+    color: #DCB062;
+}
+
+.copyright{
+    border-top: 1px solid #DCB062;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #DCB062;
+}
+
+@media (max-width: 768px) {
+    main{
+        overflow-x: hidden;
+    }
+
+    .hero{
+        width: 100vw;
+        height: 100vh;
+    }
+
+    .hero h3{
+        text-align: center;
+        font-size: 40px;
+        width: 500px;
+    }
+
+    .who{
+        flex-direction: column-reverse;
+        gap: 50px;
+    }
+
+    .who h3{
+        font-size: 30px;
+    }
+
+    .who img{
+        width: 600px;
+    }
+
+    .purpose{
+        margin-bottom: 250px;
+    }
+
+    .purpose h3{
+        font-size: 30px;
+    }
+
+    .purpose .container{
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .meet_team h3{
+        font-size: 30px;
+    }
+
+    .member_containers{
+        flex-direction: column;
+        margin-bottom: 10px;
+    }
+
+    #view_all{
+        margin-left: 10px;
+    }
+
+    .testimonial{
+        margin-top: 400px;
+    }
+
+    .testimonial h3{
+        font-size: 30px;
+    }
+
+    .testimonial p{
+        width: 500px;
+    }
+
+    .cta h3{
+        font-size: 30px;
+    }
+
+    .footer{
+        flex-direction: column;
+        gap: 50px;
+        margin-bottom: 50px;
+    }
+
+    .copyright{
+        padding: 30px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    main{
+        overflow-x: hidden;
+    }
+
+    header{
+        width: 100vw;
+        height: 50px;
+    }
+
+    .header h3{
+        font-size: 20px;
+        width: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero h3{
+        font-size: 25px;
+        width: 400px;
+        text-align: center;
+    }
+
+    .hero p{
+        font-size: 16px;
+        width: 380px;
+    }
+
+    .hero .btn{
+        width: 330px;
+    }
+
+    .hero .btn button{
+        font-size: 12px;
+        width: 150px;
+        height: 40px;
+    }
+
+    .who h3{
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .who p{
+        font-size: 13px;
+        width: 300px;
+        line-height: 20px;
+        margin-bottom: 15px;
+    }
+
+    .who button{
+        width: 120px;
+        height: 40px;
+        font-size: 10px;
+    }
+
+    .who img{
+        width: 370px;
+    }
+
+    .purpose h3{
+        font-size: 20px;
+    }
+
+    .purpose .container{
+        justify-content: center;
+
+    }
+
+    .purpose .container .box{
+        transform: scale(0.8);
+    }
+
+    .purpose .container .box:hover{
+        transform: scale(0.9);
+    }
+
+    .purpose{
+        margin-bottom: 550px;
+    }
+
+    .meet_team h3{
+        font-size: 20px;
+    }
+
+    .meet_team p{
+        font-size: 13px;
+        line-height: 30px;
+    }
+    
+    .member_containers{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .member_container{
+        gap: 70px;
+        flex-direction: column;
+    }
+
+    .testimonial{
+        margin-top: 1050px;
+    }
+
+    .testimonial h3{
+        font-size: 20px;
+    }
+
+    .testimonial p{
+        width: 300px;
+        font-size: 13px;
+    }
+
+    .testimonial_card .testimonial_box{
+        width: 350px;
+        font-size: 13px;
+    }
+
+    .cta h3{
+        font-size: 20px;
+    }
+
+    .cta p{
+        font-size: 13px;
+    }
+
+    .cta button{
+        font-size: 13px;
+        width: 150px;
+        height: 40px;
+    }
+
+    .footer .logo_head h4{
+        font-size: 16px;
+    }
+
+    .footer .logo_head p{
+        line-height: 20px;
+        font-size: 13px;
+    }
+
+    .quick_links h4{
+        font-size: 16px;
+    }
+
+    .quick_links a{
+        font-size: 13px;
+    }
+
+    .connect h4{
+        font-size: 16px;
+    }
+
+    .connect a{
+        font-size: 13px;
+    }
+
+    .copyright p{
+        font-size: 12px;
+    }
+}

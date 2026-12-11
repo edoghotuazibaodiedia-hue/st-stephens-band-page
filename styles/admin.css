@@ -1,0 +1,296 @@
+.content{
+    width: 90%;
+    padding-top: 100px;
+    justify-self: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.container{
+    width: 100%;
+    /* min-height: 100px; */
+    margin-top: 20px;
+    padding: 10px 30px;
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0px 2px #DCB062;
+}
+
+.box{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#serial{
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 15px;
+    min-height: 200px;
+}
+
+#names{
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 15px;
+    min-height: 200px;
+}
+
+#dept{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 15px;
+    min-height: 200px;
+}
+
+.head{
+    width: 100%;
+    display: flex;
+    align-items: center; 
+}
+
+.para{
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+#add{
+    width: 100px;
+    height: 40px;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    background: #DF050B;
+    margin: 50px auto 0;
+    transition: .3s ease;
+    cursor: pointer;
+}
+
+#add:active{
+    transform: scale(0.9);
+}
+
+/* Inputs section */
+#inputs{
+    width: 400px;
+    height: 350px;
+    padding: 20px;
+    box-shadow: 0 0 5px #DCB062;
+    border: none;
+    border-radius: 5px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #DCB062;
+    position: absolute;
+    top: 100px;
+    right: 100px;
+}
+
+#inputs h3{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#inputs p{
+    text-align: center;
+    margin-top: 10px;
+}
+
+#form{
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+#inputs label{
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+#inputs input{
+    width: 100%;
+    height: 30px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    padding-left: 10px;
+    outline: none;
+    background: transparent;
+    transition: .3s ease;
+}
+
+#inputs input:focus{
+    box-shadow: 0 0px 5px #DCB062;
+}
+
+#inputs button{
+    margin-top: 30px;
+    width: 100%;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    background: #DF050B;
+    color: #fff;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+#inputs button:active{
+    transform: scale(0.99);
+}
+
+.showModal{
+    animation: slideDown 1s ease;
+    position: absolute;
+}
+
+@keyframes slideDown {
+    from{
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+.closeModal{
+    animation: slideUp 2s ease;
+}
+
+@keyframes slideUp {
+    from{
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+#close{
+    position: absolute;
+    background: #DF050B;
+    color: #fff;
+    padding: 10px;
+    border-top-right-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+    cursor: pointer;
+    top: 0;
+    right: 0;
+    transition: .3s ease;
+}
+
+#close:active{
+    transform: scale(0.9);
+}
+
+@media (max-width: 768px) {
+    main{
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .content{
+        width: 90vw;
+        padding-top: 100px;
+        justify-self: center;
+        display: flex;
+        justify-content: center;
+        border-radius: 5px;
+    }
+
+    #serial{
+        width: 50px;
+        display: flex;
+        flex-direction: column;
+        padding: 10px 15px;
+        min-height: 200px;
+        font-size: 14px;
+    }
+
+    #names{
+        width: 370px;
+        display: flex;
+        flex-direction: column;
+        padding: 10px 15px;
+        min-height: 200px;
+        font-size: 14px;
+    }
+
+    #dept{
+        width: 250px;
+        display: flex;
+        flex-direction: column;
+        padding: 10px 15px;
+        min-height: 200px;
+        font-size: 14px;
+    }
+
+    .head h2{
+        font-size: 16px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    main{
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .content{
+        width: 90vw;
+        padding-top: 100px;
+        justify-self: center;
+        display: flex;
+        justify-content: center;
+        border-radius: 5px;
+    }
+
+    #serial{
+        width: 50px;
+        display: flex;
+        flex-direction: column;
+        padding: 10px 15px;
+        min-height: 200px;
+        font-size: 14px;
+    }
+
+    #names{
+        width: 370px;
+        display: flex;
+        flex-direction: column;
+        padding: 10px 15px;
+        min-height: 200px;
+        font-size: 14px;
+    }
+
+    #dept{
+        width: 250px;
+        display: flex;
+        flex-direction: column;
+        padding: 10px 15px;
+        min-height: 200px;
+        font-size: 14px;
+    }
+
+    .head h2{
+        font-size: 16px;
+    }
+}

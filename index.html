@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St Stephen's Band</title>
+    <link href="https://fonts.cdnfonts.com/css/ballista" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./styles/inherit.css">
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <div class="header">
+                <div class="logo"><h3>St. Stephen's Band</h3></div>
+                <nav>
+                    <a href="#">HOME</a>
+                    <a href="#">ABOUT</a>
+                    <a href="#">MEMBERS</a>
+                    <a href="#">GALLERY</a>
+
+                    <!-- <button>Become A Member</button> -->
+                </nav>
+
+                <!-- HAMBURGER MENU BTN -->
+
+                <div class="menu-btn" id="menu_btn" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+        </header>
+
+        <aside id="aside" class="showMenu">
+            <div class="menu">
+                <div class="closeMenu"><h3 id="closeMenu" onclick="hideMenu()">X</h3></div>
+                <a href="#">HOME</a>
+                <a href="#">ABOUT</a>
+                <a href="#">MEMBERS</a>
+                <a href="#">GALLERY</a>
+            </div>
+        </aside>
+
+        <div class="hero">
+            <h3>RAISING A SOUND THAT GLORIFIES GOD</h3>
+            <P>We are a gospel music ministry, passionate about worship, service,
+                and using our gifts to glorify God
+            </P>
+            <div class="btn">
+                <button>Join the Ministry</button>
+                <button>Discover Our Story</button>
+            </div>
+        </div>
+
+        <!-- Who We Are -->
+         <div class="who">
+
+             <img src="./images/sub_background.webp" alt="worship_img" width="500x">
+
+            <div class="who_content">
+                <h3>Who We Are - More Than Music</h3>
+                <p>We Don't Just Play Music. We Worship</p>
+                <p>
+                    We are a passionate team of singers and instrumentalists united
+                    by one purpose, to glorify God through music and serve His church with excellence
+                </p>
+                <button>Learn more about us</button>
+            </div>
+         </div>
+
+         <div class="purpose">
+            <h3>Our Purpose - One Sound. One Purpose.</h3>
+
+            <div class="container">
+
+                <div class="box">
+                    <div class="icon"><img src="./images/hand-heart.webp" alt="hand-heart_img"></div>
+                    <h4>Worship</h4>
+                    <p>
+                        Creating an atmosphere where hearts can connect with God
+                    </p>
+                </div>
+
+                <div class="box">
+                    <div class="icon"><img src="./images/sparkles.webp" alt="sparkles_img"></div>
+                    <h4>Excellence</h4>
+                    <p>
+                        Developing our gifts and giving God our very best.
+                    </p>
+                </div>
+
+                <div class="box">
+                    <div class="icon"><img src="./images/church.webp" alt=""></div>
+                    <h4>Service</h4>
+                    <p>
+                        Using our talents to serve the church and impact lives.
+                    </p>
+                </div>
+
+            </div>
+         </div>
+
+         <div class="meet_team">
+            <h3>Meet the Team</h3>
+                <p><i>Meet the team behind the sound</i></p>
+                <p><i>Different gifts. One purpose. Together, we serve God through music</i></p>
+
+                <div class="member_containers">
+                    
+                <div class="member_container">
+                    <div class="member_box">
+                        <div class="member_card">
+                            <div class="image"><img src="./images/angbare.webp" alt="angbare_img" height="200px" id="md_img"></div>
+                            <h4>Min. Goodluck Angbare</h4>
+                            <p>Leading with passion, humility, and a heart for worship</p>
+                        </div>
+                    </div>
+
+                    <div class="member_box">
+                        <div class="member_card">
+                            <div class="image"><img src="./images/david.webp" alt="david_img" height="200px"></div>
+                            <h4>Min. David</h4>
+                            <p>Provides the rhythm and energy behind the sound</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member_container">
+                    <div class="member_box">
+                        <div class="member_card">
+                            <div class="image"><img src="./images/gifted.webp" alt="gifted_img" height="200px"></div>
+                            <h4>Min. Gifted</h4>
+                            <p>Inspiring hearts to praise and honour the most high</p>
+                        </div>
+                    </div>
+
+                    <div class="member_box">
+                        <div class="member_card">
+                            <div class="image"><img src="./images/mercy.webp" alt="mercy_png" height="200px" id="mercy_img"></div>
+                            <h4>Min. Skiddo Mercy</h4>
+                            <p>Using her voice to inspire hearts and lead others into worship</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- <a href="#" id="view_all">View all members</a> -->
+        </div>
+
+        <!-- Testimonial Section -->
+         <div class="testimonial">
+            <h3>Words From Those We've Served</h3>
+            <p id="intro">Our ministry is about more than music.
+                It's about creating moments that touch hearts and draw pwople closer to God
+            </p>
+
+            <div class="testimonial_card">
+                <div class="testimonial_box">
+                    <p><i>"Their worshp was truly powerful. The atmosphere was filled with joy, and you could
+                        feel the presence of God throughout the service."</i></p>
+                        <h4> - Pastor Michael</h4>
+                </div>
+
+                <div class="testimonial_box">
+                    <p>"The band don't just perform; they minister. Their passion, unity, and dedication are evident
+                        every time they lead worship"</p>
+                        <h4> - Grace Williams</h4>
+                </div>
+
+                <div class="testimonial_box">
+                    <p>"Their commitment to excellence while keeping Christ at the center is inspiring.
+                        They have been a blessing to our church and our programs"</p>
+                        <h4> - Daniel Okoro</h4>
+                </div>
+            </div>
+         </div>
+
+         <div class="cta">
+            <h3>Ready to serve with us?</h3>
+            <p>Use your gift. Serve with purpose. Glorify God</p>
+            <button>Join the Ministry</button>
+         </div>
+
+         <footer>
+            <div class="footer">
+                <div class="logo_head">
+                    <h4>St. Stephen's Band, Otuoke</h4>
+                    <p>
+                        Raising a sound that glorifies God.
+                        A gospel music ministry dedicated to worship, service, and excellence
+                    </p>
+                </div>
+
+                <div class="quick_links">
+                    <h4>Quick Links</h4>
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Members</a>
+                    <a href="#">Events</a>
+                    <a href="#">Gallery</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div class="connect">
+                    <h4>Connect with us</h4>
+                    <div class="icon_links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Youtube</a>
+                        <a href="#">TikTok</a>
+                        <a href="#">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p id="copy">&copy; 2026 St. Stephen's Band Otuoke</p>
+                <p id="made">Sing praises... to God...</p>
+            </div>
+         </footer>
+    </main>
+    <script src="./scripts/navigation.js"></script>
+</body>
+</html>

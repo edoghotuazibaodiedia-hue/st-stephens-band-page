@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Stephen's Band</title>
+    
+    <link rel="stylesheet" href="./styles/inherit.css">
+    <link rel="stylesheet" href="./styles/admin.css">
+</head>
+<body>
+    <main id="main">
+        <header>
+            <div class="header">
+                <div class="logo"><h3>St. Stephen's Band</h3></div>
+                <nav>
+                    <a href="index.html">HOME</a>
+                    <a href="#">ABOUT</a>
+                    <a href="#">MEMBERS</a>
+                    <a href="#">GALLERY</a>
+
+                    <!-- <button>Become A Member</button> -->
+                </nav>
+
+                <!-- HAMBURGER MENU BTN -->
+
+                <div class="menu-btn" id="menu_btn" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+
+
+        <section class="content">
+            <div class="container">
+
+                <div class="box">
+
+                    <div>
+                        <div class="head">
+                            <h2>S/N</h2>
+                        </div>
+                        <div id="serial"></div>
+                    </div>
+
+                    <div>
+                        <div class="head">
+                            <h2>Names</h2>
+                        </div>
+                        <div id="names"></div>
+                    </div>
+
+                    <div>
+                        <div class="head">
+                            <h2>Department</h2>
+                        </div>
+
+                        <div id="dept"></div>
+                    </div>
+                    
+                </div>
+
+                <button id="add" onclick="showModal()">Add Member</button>
+            </div>
+        </section>       
+    </main>
+
+        <section id="inputs">
+            <h3 id="close">X</h3>
+            <h3>New Member</h3>
+            <p>Fill in the details of the new member</p>
+
+            <form id="form">
+                <label for="nameInput">Name</label>
+                <input type="text" id="nameInput">
+
+                <label for="deptInput">Department</label>
+                <input type="text" id="deptInput">
+
+                <button id="addMemberBtn">Add Member</button>
+            </form>
+        </section>
+
+    <script src="./scripts/admin.js"></script>
+</body>
+</html>
